@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Chandana B M | Resume</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+<style>
+:root{
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+  --bg:#f7f7fb;--surface:#fff;--text:#1c1b2e;--muted:#5d5b78;--line:#e6e5f0;
+  --accent:#6d5efc;--accent2:#22c1c3;--shadow:0 8px 30px rgba(60,50,140,.08);
+  --head:'Fraunces',Georgia,serif;--body:'Plus Jakarta Sans',system-ui,-apple-system,'Segoe UI',sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){--bg:#0f0f1a;--surface:#181828;--text:#f0effa;--muted:#a3a1c2;--line:#2a2a40;--shadow:0 8px 30px rgba(0,0,0,.4)}
+}
+:root[data-theme="dark"]{--bg:#0f0f1a;--surface:#181828;--text:#f0effa;--muted:#a3a1c2;--line:#2a2a40;--shadow:0 8px 30px rgba(0,0,0,.4)}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 72px)}
+body{margin:0;background:var(--bg);color:var(--text);font-family:var(--body);line-height:1.65;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--surface);z-index:60}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:color-mix(in srgb,var(--surface) 85%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+.logo{font-family:var(--head);font-weight:700;font-size:1.2rem;color:var(--text);text-decoration:none}
+.logo span{color:var(--accent)}
+.links{display:flex;gap:4px;align-items:center}
+.links a{color:var(--muted);text-decoration:none;font-size:.9rem;font-weight:500;padding:8px 12px;border-radius:999px;transition:.25s}
+.links a:hover,.links a.active{color:var(--accent);background:color-mix(in srgb,var(--accent) 10%,transparent)}
+.tbtn{border:1px solid var(--line);background:var(--surface);color:var(--text);width:38px;height:38px;border-radius:50%;cursor:pointer;font-size:1rem;transition:.25s;margin-left:6px}
+.tbtn:hover{transform:rotate(20deg);border-color:var(--accent)}
+.hero{padding:88px 0 64px;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;width:420px;height:420px;right:-120px;top:-100px;background:radial-gradient(circle,var(--accent) 0%,transparent 70%);opacity:.18;filter:blur(20px);animation:float 9s ease-in-out infinite}
+.hero::after{content:"";position:absolute;width:300px;height:300px;left:-100px;bottom:-80px;background:radial-gradient(circle,var(--accent2) 0%,transparent 70%);opacity:.15;filter:blur(20px);animation:float 11s ease-in-out infinite reverse}
+@keyframes float{50%{transform:translateY(24px)}}
+.hero .wrap{position:relative;z-index:1}
+.badge{display:inline-flex;align-items:center;gap:8px;font-size:.8rem;font-weight:600;padding:6px 14px;border-radius:999px;background:color-mix(in srgb,var(--accent) 12%,transparent);color:var(--accent)}
+.badge i{width:8px;height:8px;border-radius:50%;background:var(--accent2);animation:pulse 2s infinite}
+@keyframes pulse{50%{opacity:.3}}
+h1{font-family:var(--head);font-size:clamp(2.4rem,7vw,4.4rem);line-height:1.08;margin:18px 0 12px;letter-spacing:-.02em}
+h1 em{font-style:normal;background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{font-size:clamp(1rem,2.4vw,1.2rem);color:var(--muted);max-width:560px;margin:0 0 28px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:12px 24px;border-radius:999px;font-weight:600;font-size:.95rem;text-decoration:none;transition:.25s}
+.btn.p{background:linear-gradient(90deg,var(--accent),#8a7dff);color:#fff;box-shadow:0 8px 20px rgba(109,94,252,.35)}
+.btn.p:hover{transform:translateY(-3px)}
+.btn.s{border:1px solid var(--line);color:var(--text);background:var(--surface)}
+.btn.s:hover{border-color:var(--accent);color:var(--accent);transform:translateY(-3px)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:44px;max-width:560px}
+.stat{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px;text-align:center}
+.stat b{display:block;font-family:var(--head);font-size:1.6rem;color:var(--accent)}
+.stat span{font-size:.78rem;color:var(--muted)}
+section{padding:64px 0}
+.eyebrow{font-size:.78rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+h2{font-family:var(--head);font-size:clamp(1.7rem,4vw,2.4rem);margin:6px 0 32px}
+.grid{display:grid;gap:18px}
+.g2{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.g3{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:24px;box-shadow:var(--shadow);transition:transform .3s,border-color .3s,box-shadow .3s}
+.card:hover{transform:translateY(-6px);border-color:var(--accent);box-shadow:0 16px 40px rgba(109,94,252,.18)}
+.ico{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;background:linear-gradient(135deg,color-mix(in srgb,var(--accent) 18%,transparent),color-mix(in srgb,var(--accent2) 18%,transparent));margin-bottom:14px}
+.ico svg{width:22px;height:22px;stroke:var(--accent);fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.card h3{margin:0 0 4px;font-size:1.05rem}
+.card p{margin:0;color:var(--muted);font-size:.92rem}
+.edu .row{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap}
+.score{font-family:var(--head);font-size:1.6rem;color:var(--accent);line-height:1}
+.score small{font-size:.7rem;color:var(--muted);font-family:var(--body);display:block;text-align:right;margin-top:4px}
+.year{display:inline-block;margin-top:12px;font-size:.78rem;font-weight:600;padding:4px 12px;border-radius:999px;background:color-mix(in srgb,var(--accent2) 16%,transparent);color:var(--accent2)}
+.bar{height:6px;background:var(--line);border-radius:99px;margin-top:14px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;border-radius:99px;background:linear-gradient(90deg,var(--accent),var(--accent2));transition:width 1.2s cubic-bezier(.2,.8,.2,1)}
+.visible .bar i{width:var(--w)}
+.list{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.list li{display:flex;gap:12px;align-items:flex-start;color:var(--muted);font-size:.95rem}
+.list li::before{content:"";flex:none;width:8px;height:8px;border-radius:50%;margin-top:9px;background:linear-gradient(135deg,var(--accent),var(--accent2))}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{padding:9px 18px;border-radius:999px;border:1px solid var(--line);background:var(--surface);font-weight:600;font-size:.9rem;transition:.25s}
+.chip:hover{border-color:var(--accent);color:var(--accent);transform:translateY(-3px)}
+footer{border-top:1px solid var(--line);padding:32px 0;text-align:center;color:var(--muted);font-size:.88rem}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease;transition-delay:var(--d,0s)}
+.reveal.visible{opacity:1;transform:none}
+@media (max-width:640px){.links a:not(.keep){display:none}.hero{padding:56px 0 40px}section{padding:44px 0}.stats{gap:10px}.stat{padding:12px 6px}}
+@media (min-width:641px) and (max-width:900px){.links a{padding:8px 9px;font-size:.85rem}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}.reveal{opacity:1;transform:none}.bar i{width:var(--w)}}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="logo" href="#home">Chandana<span>.</span></a>
+  <div class="links">
+    <a href="#education">Education</a><a href="#skills">Skills</a><a href="#courses">Courses</a><a href="#activities">Activities</a><a href="#initiative" class="keep">Initiative</a>
+    <button class="tbtn" id="theme" aria-label="Toggle theme">◐</button>
+  </div>
+</div></nav>
+
+<header class="hero" id="home"><div class="wrap">
+  <span class="badge reveal"><i></i> Open to learning &amp; opportunities</span>
+  <h1 class="reveal" style="--d:.08s">Hi, I’m <em>Chandana B M</em></h1>
+  <p class="sub reveal" style="--d:.16s">Electronics and Communication Engineering student at Rajeev Institute of Technology, Hassan, building a strong foundation in programming, Python and Artificial Intelligence.</p>
+  <div class="cta reveal" style="--d:.24s"><a class="btn p" href="#skills">View Skills</a><a class="btn s" href="#education">Education</a></div>
+  <div class="stats reveal" style="--d:.32s">
+    <div class="stat"><b>84%</b><span>PUC · 2025</span></div>
+    <div class="stat"><b>88%</b><span>SSLC · 2023</span></div>
+    <div class="stat"><b>4</b><span>Courses</span></div>
+  </div>
+</div></header>
+
+<section id="education"><div class="wrap">
+  <div class="eyebrow">Background</div><h2>Education</h2>
+  <div class="grid g2 edu">
+    <article class="card reveal" style="grid-column:1/-1"><div class="ico"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M9 2v2M15 2v2M9 20v2M15 20v2M2 9h2M2 15h2M20 9h2M20 15h2"/></svg></div><div class="row"><div><h3>Engineering Student · ECE</h3><p>Rajeev Institute of Technology, Hassan</p></div></div><span class="year">Electronics and Communication Engineering</span> <span class="year">Currently pursuing</span></article>
+    <article class="card reveal"><div class="ico"><svg viewBox="0 0 24 24"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg></div>
+      <div class="row"><div><h3>PUC</h3><p>Master’s PU College</p></div><div class="score">84<small>Marks</small></div></div>
+      <span class="year">2025</span><div class="bar" style="--w:84%"><i></i></div></article>
+    <article class="card reveal" style="--d:.1s"><div class="ico"><svg viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5z"/><path d="M4 19.5V21h16"/></svg></div>
+      <div class="row"><div><h3>SSLC</h3><p>Hoysala High School</p></div><div class="score">88<small>Marks</small></div></div>
+      <span class="year">2023</span><div class="bar" style="--w:88%"><i></i></div></article>
+  </div>
+</div></section>
+
+<section id="skills"><div class="wrap">
+  <div class="eyebrow">Expertise</div><h2>Technical Skills</h2>
+  <div class="grid g3">
+    <article class="card reveal"><div class="ico"><svg viewBox="0 0 24 24"><path d="m8 7-5 5 5 5M16 7l5 5-5 5"/></svg></div><h3>C Programming</h3><p>Core syntax, logic building and problem solving.</p></article>
+    <article class="card reveal" style="--d:.1s"><div class="ico"><svg viewBox="0 0 24 24"><path d="M4 17l6-6-6-6M12 19h8"/></svg></div><h3>Python Basics</h3><p>Fundamentals of scripting and simple programs.</p></article>
+    <article class="card reveal" style="--d:.2s"><div class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></div><h3>Computer Fundamentals</h3><p>Strong understanding of essential computing concepts.</p></article>
+  </div>
+</div></section>
+
+<section id="soft"><div class="wrap"><div class="eyebrow">Strengths</div><h2>Soft Skills</h2><div class="chips reveal"><span class="chip">Communication</span><span class="chip">Teamwork</span><span class="chip">Problem-solving</span><span class="chip">Leadership</span></div></div></section>
+
+<section id="courses"><div class="wrap">
+  <div class="eyebrow">Learning</div><h2>Courses</h2>
+  <div class="chips reveal">
+    <span class="chip">C Programming</span><span class="chip">Python Programming</span><span class="chip">Basics of Artificial Intelligence</span><span class="chip">Prompt Engineering</span>
+  </div>
+</div></section>
+
+<section id="activities"><div class="wrap">
+  <div class="eyebrow">Beyond the classroom</div><h2>Co-curricular Activities</h2>
+  <div class="grid g2">
+    <article class="card reveal"><div class="ico"><svg viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.6 2.6-2.4-.6-.6-2.4z"/></svg></div><h3>Technical Workshops</h3><p>Participated in hands-on technical workshops.</p></article>
+    <article class="card reveal" style="--d:.08s"><div class="ico"><svg viewBox="0 0 24 24"><rect x="2" y="5" width="14" height="14" rx="2"/><path d="m16 10 6-3v10l-6-3"/></svg></div><h3>Webinars</h3><p>Attended webinars to stay current with technology.</p></article>
+    <article class="card reveal" style="--d:.16s"><div class="ico"><svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V8l7-5 7 5v13M9 21v-6h6v6"/></svg></div><h3>Project Exhibitions</h3><p>Participated in project exhibitions.</p></article>
+    <article class="card reveal" style="--d:.24s"><div class="ico"><svg viewBox="0 0 24 24"><path d="M3 3h18v12H3zM8 21l4-6 4 6"/></svg></div><h3>Technical Presentations</h3><p>Participated in technical presentations.</p></article>
+  </div>
+</div></section>
+
+<section id="initiative"><div class="wrap">
+  <div class="eyebrow">Mindset</div><h2>Initiative</h2>
+  <div class="card reveal"><ul class="list">
+    <li>Participated in college activities.</li>
+    <li>Took initiative in team projects.</li>
+    <li>Actively involved in learning new technologies.</li>
+  </ul></div>
+</div></section>
+
+<footer><div class="wrap">© <span id="yr"></span> Chandana B M · Built with HTML, CSS3 &amp; JavaScript</div></footer>
+
+<script>
+(function(){
+  var r=document.documentElement;
+  document.getElementById('yr').textContent=new Date().getFullYear();
+  document.getElementById('theme').addEventListener('click',function(){
+    var dark=r.getAttribute('data-theme')==='dark'||(!r.getAttribute('data-theme')&&matchMedia('(prefers-color-scheme: dark)').matches);
+    r.setAttribute('data-theme',dark?'light':'dark');
+  });
+  var io=new IntersectionObserver(function(es){
+    es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('visible');io.unobserve(e.target)}});
+  },{threshold:.15});
+  document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+  var links=document.querySelectorAll('.links a');
+  var so=new IntersectionObserver(function(es){
+    es.forEach(function(e){if(e.isIntersecting){links.forEach(function(a){a.classList.toggle('active',a.getAttribute('href')==='#'+e.target.id)})}});
+  },{rootMargin:'-45% 0px -50% 0px'});
+  document.querySelectorAll('section').forEach(function(s){so.observe(s)});
+})();
+</script>
+</body>
+</html>
